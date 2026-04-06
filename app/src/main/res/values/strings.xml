@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OneCore File Manager</string>
+    <string name="workspace_all_apps">All Apps</string>
+    <string name="workspace_gaming">Gaming</string>
+    <string name="workspace_social">Social</string>
+    <string name="welcome_title">Your Data, Your Rules</string>
+    <string name="get_started">Get Started</string>
+</resources>
